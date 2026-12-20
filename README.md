@@ -1,3 +1,29 @@
+# class_lsec: Luciano–Saridakis entropic cosmology in CLASS
+
+This is a modified version of [CLASS](https://github.com/lesgourg/class_public) v3.3.4 that implements the **Luciano–Saridakis entropic cosmology (LSEC)**. In this model the Friedmann equations follow from the Luciano–Saridakis generalized entropy, and the expansion rate H(a) of the modified Friedmann equation replaces the ΛCDM one in the background module. Thermodynamics, perturbations and the rest of the code are those of CLASS v3.3.4.
+
+## Usage
+
+Compile CLASS as usual (see below) and add to your `.ini` file:
+
+```
+use_lsec = yes
+lsec_epsilon = 1.0          # entropic exponent epsilon
+lsec_alphaeps_tilde = 1.0   # dimensionless coupling alpha_epsilon tilde
+```
+
+With `use_lsec = no` (the default) the code runs standard ΛCDM. See the paper below for the definition of the parameters.
+
+## Citation
+
+If you use this code, please cite the paper that introduced it, together with the CLASS papers:
+
+> M. Leizerovich, S. J. Landau, G. G. Luciano, A. Papatriantafyllou and E. N. Saridakis, *Observational constraints on Luciano–Saridakis entropic cosmology*, Physics of the Dark Universe **52**, 102333 (2026), [doi:10.1016/j.dark.2026.102333](https://doi.org/10.1016/j.dark.2026.102333), [arXiv:2603.03568](https://arxiv.org/abs/2603.03568).
+
+Modifications by Matías Leizerovich (IFIBA, University of Buenos Aires). The original CLASS README follows.
+
+---
+
 CLASS: Cosmic Linear Anisotropy Solving System  {#mainpage}
 ==============================================
 
